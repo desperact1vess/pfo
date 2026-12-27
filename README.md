@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Никита, Full-Stack разработчик">
+<img src="banner.svg" width="100%" alt="Никита, Full-Stack разработчик">
 
 <p align="center">
 <a href="https://kwork.ru/user/psychocredo"><b>Заказать на Kwork</b></a> · <a href="https://t.me/mepoov"><b>Telegram</b></a> · <a href="#какие-сайты-я-могу-для-вас-создать">Услуги</a> · <a href="#мои-проекты">Проекты</a> · <a href="#как-идёт-работа">Этапы</a>
@@ -34,13 +34,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/desperact1vess/Project-END---web_studio"><img src="assets/studio.png" alt="NexusLab: сайт веб-студии"></a>
+<a href="https://github.com/desperact1vess/Project-END---web_studio"><img src="studio.png" alt="NexusLab: сайт веб-студии"></a>
 <h3>NexusLab: сайт веб-студии</h3>
 <p>Демо-проект. Корпоративный сайт с услугами, проектами, командой и контактами.</p>
 <p><b>Стек:</b> HTML, CSS<br><a href="https://github.com/desperact1vess/Project-END---web_studio">Открыть код</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/desperact1vess/react-KT4"><img src="assets/booking.png" alt="Клиника: записи на приём"></a>
+<a href="https://github.com/desperact1vess/react-KT4"><img src="booking.png" alt="Клиника: записи на приём"></a>
 <h3>Клиника: записи на приём</h3>
 <p>Учебный командный проект. Админ-панель: таблица, поиск, добавление, изменение и удаление записей.</p>
 <p><b>Стек:</b> React, TypeScript, TanStack, shadcn/ui<br><a href="https://github.com/desperact1vess/react-KT4">Открыть код</a></p>
@@ -48,13 +48,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/desperact1vess/KT1-react-frontend-blog"><img src="assets/blog.png" alt="Блог по макету Figma"></a>
+<a href="https://github.com/desperact1vess/KT1-react-frontend-blog"><img src="blog.png" alt="Блог по макету Figma"></a>
 <h3>Блог по макету Figma</h3>
 <p>Учебный проект. Вёрстка блога с главной страницей и списком работ.</p>
 <p><b>Стек:</b> React, TypeScript, Vite<br><a href="https://github.com/desperact1vess/KT1-react-frontend-blog">Открыть код</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/desperact1vess/react-XO-KT2"><img src="assets/xo.png" alt="Крестики-нолики"></a>
+<a href="https://github.com/desperact1vess/react-XO-KT2"><img src="xo.png" alt="Крестики-нолики"></a>
 <h3>Крестики-нолики</h3>
 <p>Учебный проект. Игра, которая сохраняет партию в браузере.</p>
 <p><b>Стек:</b> React, TypeScript, CSS Modules<br><a href="https://github.com/desperact1vess/react-XO-KT2">Открыть код</a></p>
